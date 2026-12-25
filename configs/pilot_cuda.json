@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "study": "pilot_cuda",
+  "publication_eligible": false,
+  "device": "cuda",
+  "dtype": "float64",
+  "root_seed": 271828,
+  "array": {"tentacles": 3, "elements_per_tentacle": 6, "segments": 2, "quadrature_points": 64},
+  "splits": {"train": 256, "validation": 128, "test": 0},
+  "optimizer": {"steps": 21, "multi_starts": 4, "polish_steps": 5, "eta": 0.02, "c": 0.015, "beta": 0.7},
+  "training": {"epochs": 100, "hidden": 128, "depth": 4, "learning_rate": 0.001},
+  "patterns": {"n_mu": 181, "n_phi": 360, "exclusion_degrees": 10.0}
+}

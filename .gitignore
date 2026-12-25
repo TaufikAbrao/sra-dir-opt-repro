@@ -1,0 +1,10 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+/artifacts/
+/models/
+/old/
+/dist/

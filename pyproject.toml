@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sra-optimization"
+version = "0.1.0"
+description = "Scientifically validated 2SMM/SWMM directivity optimization with Projected SPSA and DU-SPSA"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "safetensors==0.6.2",
+  "matplotlib==3.10.5",
+  "pypdf==6.0.0",
+]
+
+[project.optional-dependencies]
+cpu = ["torch==2.8.0"]
+cu128 = ["torch==2.8.0"]
+
+[dependency-groups]
+dev = ["pytest==8.4.1"]
+
+[tool.uv]
+conflicts = [
+  [
+    { extra = "cpu" },
+    { extra = "cu128" },
+  ],
+]
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cpu", extra = "cpu" },
+  { index = "pytorch-cu128", extra = "cu128" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[project.scripts]
+sra-opt = "sra_optimization.cli.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sra_optimization"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+  "unit: fast analytical unit tests",
+  "smoke_cpu: complete production-path CPU smoke test",
+  "smoke_cuda: CUDA smoke and parity test",
+  "integration: component integration tests",
+  "replay: deterministic replay tests",
+  "scientific_acceptance: scientific release-gate tests",
+]

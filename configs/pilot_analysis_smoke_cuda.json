@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "study": "pilot_analysis_smoke_cuda",
+  "publication_eligible": false,
+  "device": "cuda",
+  "dtype": "float64",
+  "root_seed": 424242,
+  "training_seeds": 2,
+  "array": {"tentacles": 2, "elements_per_tentacle": 3, "segments": 2, "quadrature_points": 16},
+  "splits": {"train": 4, "validation": 3, "test": 0},
+  "optimizer": {"steps": 5, "multi_starts": 4, "polish_steps": 5, "eta": 0.025, "c": 0.02, "beta": 0.5},
+  "training": {"epochs": 2, "hidden": 16, "depth": 2, "learning_rate": 0.003},
+  "patterns": {"n_mu": 10, "n_phi": 20, "exclusion_degrees": 25.0},
+  "analysis": {
+    "confidence": 0.95,
+    "target_half_width_dbi": 0.2,
+    "planned_training_seeds": 10,
+    "max_training_seeds": 20,
+    "min_test_directions": 8,
+    "max_test_directions": 256,
+    "bootstrap_replicates": 100,
+    "precision_training_seeds": 1,
+    "precision_mean_abs_tolerance_dbi": 0.05,
+    "precision_max_abs_tolerance_dbi": 0.2
+  }
+}

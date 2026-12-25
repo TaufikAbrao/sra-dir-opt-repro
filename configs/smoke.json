@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "study": "smoke",
+  "publication_eligible": false,
+  "device": "cpu",
+  "dtype": "float64",
+  "root_seed": 314159,
+  "array": {"tentacles": 2, "elements_per_tentacle": 3, "segments": 2, "quadrature_points": 16},
+  "splits": {"train": 4, "validation": 3, "test": 2},
+  "optimizer": {"steps": 5, "multi_starts": 4, "polish_steps": 5, "eta": 0.025, "c": 0.02, "beta": 0.5},
+  "training": {"epochs": 2, "hidden": 16, "depth": 2, "learning_rate": 0.003, "evaluation_batch_size": 1},
+  "patterns": {"n_mu": 10, "n_phi": 20, "exclusion_degrees": 25.0}
+}

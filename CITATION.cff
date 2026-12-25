@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the manuscript and this repository."
+title: "sra-optimization: budget-controlled directivity optimization for 2SMM and SWMM soft-robot-inspired apertures"
+type: software
+license: MIT
+version: 1.0.0
+date-released: 2026-12-25
+authors:
+  - family-names: Martins
+    given-names: Rafael Marasca
+  - family-names: de Souza
+    given-names: Wilson
+    suffix: Jr.
+  - family-names: Costa
+    given-names: Bruno Felipe
+  - family-names: Marinello Filho
+    given-names: José C.
+  - family-names: Abrão
+    given-names: Taufik
+  - family-names: Demo Souza
+    given-names: Richard
+  - family-names: Yan
+    given-names: Shaoshi
+  - family-names: Pervaiz
+    given-names: Haris
+identifiers:
+  - type: doi
+    value: "TBD"
+    description: "Repository DOI (to be assigned on release)"
+references:
+  - type: article
+    title: "Budget-Controlled Directivity Optimization for Continuous and Segment-Wise Soft-Robot-Inspired Apertures"
+    authors:
+      - family-names: Martins
+        given-names: Rafael Marasca
+      - family-names: de Souza
+        given-names: Wilson
+        suffix: Jr.
+      - family-names: Costa
+        given-names: Bruno Felipe
+      - family-names: Marinello Filho
+        given-names: José C.
+      - family-names: Abrão
+        given-names: Taufik
+      - family-names: Demo Souza
+        given-names: Richard
+      - family-names: Yan
+        given-names: Shaoshi
+      - family-names: Pervaiz
+        given-names: Haris
+    journal: "Frontiers in Communications and Networks"
+    year: 2026

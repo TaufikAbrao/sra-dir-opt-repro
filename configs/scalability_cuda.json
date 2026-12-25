@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "campaign_kind": "array_scalability",
+  "study": "scalability_cuda",
+  "publication_eligible": true,
+  "protocol_frozen": true,
+  "device": "cuda",
+  "dtype": "float64",
+  "root_seed": 314159,
+  "training_seeds": 5,
+  "array_sweep": {
+    "tentacles": 5,
+    "elements_per_tentacle": [2, 3, 4, 5, 6],
+    "segments": 2,
+    "quadrature_points": 64
+  },
+  "fixed_test_direction_degrees": {"theta": 40.9, "phi": 183.9},
+  "splits": {"train": 128, "validation": 64, "test": 128},
+  "optimizer": {"steps": 21, "multi_starts": 4, "polish_steps": 5, "eta": 0.02, "c": 0.015, "beta": 0.7},
+  "training": {"epochs": 60, "hidden": 128, "depth": 4, "learning_rate": 0.001, "microbatch_size": 64, "evaluation_batch_size": 8},
+  "patterns": {"n_mu": 181, "n_phi": 360, "exclusion_degrees": 10.0},
+  "protocol_evidence": {
+    "design_status": "resource_constrained_publication_scaling",
+    "rationale": "Five array sizes and five paired training seeds with reduced train/test counts target completion within one RTX 4060 day while preserving all six method arms.",
+    "primary_scaling_estimand": "slope of held-out mean directivity in dBi per antenna element",
+    "secondary_estimand": "directivity and radiation-pattern metrics at the preregistered common direction",
+    "scope_limitation": "Scaling intervals quantify between-training-seed variability for this fixed five-tentacle topology; they are descriptive and do not replace the primary confirmatory campaign."
+  }
+}

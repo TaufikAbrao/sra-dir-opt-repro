@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "study": "publication_1day_cuda",
+  "publication_eligible": true,
+  "protocol_frozen": true,
+  "device": "cuda",
+  "dtype": "float64",
+  "root_seed": 161803,
+  "training_seeds": 5,
+  "array": {"tentacles": 3, "elements_per_tentacle": 6, "segments": 2, "quadrature_points": 64},
+  "splits": {"train": 256, "validation": 128, "test": 512},
+  "optimizer": {"steps": 21, "multi_starts": 4, "polish_steps": 5, "eta": 0.02, "c": 0.015, "beta": 0.7},
+  "training": {"epochs": 100, "hidden": 128, "depth": 4, "learning_rate": 0.001, "microbatch_size": 128, "evaluation_batch_size": 8},
+  "patterns": {"n_mu": 181, "n_phi": 360, "exclusion_degrees": 10.0},
+  "sample_size_status": "frozen_from_pilot",
+  "protocol_evidence": {
+    "approval_status": "human_approved_resource_constraint",
+    "approval_date": "2026-08-18",
+    "design_status": "resource_constrained_publication",
+    "scope_limitation": "publication claims are limited to the pilot-scale modeled array and a 0.35 dB precision target",
+    "pilot_run": "artifacts/pilot_analysis_cuda/74d8c0a1f0652a1e/c0e703ebc20ca38e/seed_577215",
+    "pilot_configuration_hash": "74d8c0a1f0652a1e",
+    "pilot_training_source_revision": "df656dc4ac7119b5e4b58b8f59053c4428e53a72",
+    "pilot_finalization_source_revision": "38740e637f15c99ed8416357addcb559be9d7e2c",
+    "confidence": 0.95,
+    "target_half_width_dbi": 0.35,
+    "worst_expected_half_width_dbi": 0.330706,
+    "planned_training_seeds": 5,
+    "planned_test_directions": 512,
+    "pilot_training_seeds": 5,
+    "campaign_dtype_decision": "float64"
+  }
+}

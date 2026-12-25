@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "campaign_kind": "geometry_dependent_snr",
+  "study": "system_snr_cuda",
+  "publication_eligible": true,
+  "protocol_frozen": true,
+  "device": "cuda",
+  "dtype": "float64",
+  "root_seed": 271828,
+  "users": 4,
+  "channel_scenarios": 256,
+  "snr_db": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20],
+  "minimum_user_separation_degrees": 15.0,
+  "methods": [
+    "single_start_projected_spsa",
+    "du_spsa",
+    "du_spsa_plus_fixed_polish"
+  ],
+  "direction_id": 0,
+  "confidence": 0.95,
+  "bootstrap_replicates": 2000,
+  "channel_model": {
+    "name": "paired_geometry_dependent_los",
+    "equal_user_power": true,
+    "precoding": "mrt",
+    "path_gain_magnitude": 1.0
+  },
+  "scope_limitation": "This is a geometry-dependent LOS system transfer study, not a claim about rich-scattering cellular channels."
+}

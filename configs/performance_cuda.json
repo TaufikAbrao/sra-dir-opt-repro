@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "campaign_kind": "hardware_performance",
+  "study": "performance_cuda",
+  "publication_eligible": true,
+  "protocol_frozen": true,
+  "device": "cuda",
+  "dtype": "float64",
+  "root_seed": 141421,
+  "array_sizes": [10, 15, 20, 25, 30],
+  "batch_sizes": [1, 8, 32],
+  "warmup_repetitions": 5,
+  "timed_repetitions": 20,
+  "report_percentiles": [50, 95],
+  "methods": [
+    "standalone_trained_encoder",
+    "du_spsa",
+    "du_spsa_plus_fixed_polish",
+    "single_start_projected_spsa",
+    "validation_optimized_multistart_projected_spsa"
+  ],
+  "metrics": ["latency_ms", "directions_per_second", "peak_cuda_allocated_bytes", "peak_cuda_reserved_bytes", "objective_evaluations"],
+  "scope_limitation": "Hardware timing is descriptive for the recorded machine and software stack; objective-evaluation count is the hardware-independent cost measure."
+}
