@@ -25,7 +25,7 @@ authors:
     given-names: Haris
 identifiers:
   - type: doi
-    value: "TBD"
+    value: 10.5281/zenodo.25643412
     description: "Repository DOI (to be assigned on release)"
 references:
   - type: article

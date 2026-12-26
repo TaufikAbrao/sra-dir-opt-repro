@@ -1,5 +1,7 @@
 # sra-optimization: budget-controlled directivity optimization for 2SMM and SWMM soft-robot-inspired apertures
 
+[![DOI](https://zenodo.org/badge/1511914010.svg)](https://doi.org/10.5281/zenodo.25643411)
+
 Reference implementation of the numerical study reported in
 
 > R. M. Martins, W. de Souza Jr., B. F. Costa, J. C. Marinello Filho, T. Abrão, R. Demo Souza, S. Yan, and H. Pervaiz,
