@@ -3,7 +3,7 @@ message: "If you use this software, please cite the manuscript and this reposito
 title: "sra-optimization: budget-controlled directivity optimization for 2SMM and SWMM soft-robot-inspired apertures"
 type: software
 license: MIT
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-25
 authors:
   - family-names: Martins
